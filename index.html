@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abdalla Kenga, Full-Stack Web Developer and PLP July Cohort member" />
+  <meta name="author" content="Abdalla Kenga" />
+  <title>Abdalla Kenga | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f0f4f8;
+      padding-top: 70px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    /* Header */
+    header {
+      background: #D9BB41;
+      color: #1a1a2e;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 1rem 0;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      transition: opacity 0.3s;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.8;
+    }
+
+    /* Sections */
+    .section {
+      padding: 3rem 0;
+      border-bottom: 1px solid #e1e1e1;
+    }
+
+    .section-title {
+      color: #1a1a2e;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 3px solid #D9BB41;
+      display: inline-block;
+    }
+
+    /* About */
+    .about-text {
+      color: #666;
+      max-width: 700px;
+    }
+
+    /* CTA */
+    .cta-box {
+      background: rgba(15, 52, 96, 0.05);
+      padding: 2rem;
+      border-radius: 8px;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    /* Skills & Projects */
+    .skills-list, .projects-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .skill-item, .project-item {
+      background: white;
+      padding: 1.2rem;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      border-left: 4px solid #D9BB41;
+    }
+
+    .skill-item strong, .project-item strong {
+      color: #1a1a2e;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background: #D9BB41;
+      color: #1a1a2e;
+      padding: 0.7rem 1.5rem;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 1rem;
+      transition: background 0.3s;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #bfa32e;
+    }
+
+
+
+    /* Contact Form */
+    .contact-form {
+      max-width: 500px;
+      margin-top: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1a1a2e;
+      color: white;
+    }
+
+    /* responsive css */
+    @media (max-width: 768px) {
+      .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+      }
+
+      .section {
+        padding: 2rem 0;
+      }
+
+      .skills-list, .projects-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo">.abdhalla</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        Hi! I'm Abdalla, a full-stack web development enthusiast in the Power Learn Project (July Cohort). 
+        I'm passionate about front-end and back-end tech, user experience, and clean, accessible designs.
+      </p>
+    </section>
+
+    <div class="cta-box">
+      <h2>Get in touch with me</h2>
+      <p>Open to collaboration, internships, and freelance web projects.</p>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+<!-- SOME OF THE SKILLS HERE I DO NOT HAVE THEM JUST FOR THE HACKATHON PURPOSES . I ONLY HAVE THERE BASICS. eg javascript, php mysql -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills-list">
+        <li class="skill-item"><strong>Frontend:</strong> HTML, CSS, JavaScript, Bootstrap</li>
+        <li class="skill-item"><strong>Backend:</strong> PHP</li>
+        <li class="skill-item"><strong>Database:</strong> MySQL</li>        
+        <li class="skill-item"><strong>Tools:</strong> Git, VS Code</li>
+      </ul>
+      <button class="btn cV-btn" disabled>Download My CV</button>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <ul class="projects-list">
+        <li class="project-item">
+          <strong>My Portfolio:</strong> This site! Built for the PLP Hackathon using only HTML & CSS with Flex layout.
+        </li>
+        <li class="project-item">
+          <strong>More projects:</strong> Coming soon.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" class="form-control" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Abdalla Kenga | PLP July Cohort</p>
+  </footer>
+</body>
+</html>
